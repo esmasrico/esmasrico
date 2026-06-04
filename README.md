@@ -23,4 +23,4 @@ Most of these repos started as a question I couldn't answer by reading — so I 
 
 If you're hiring for something at the intersection of finance and engineering, that's exactly where I live.
 
-📫 esteban.mrb@icloud.com · [LinkedIn](https://linkedin.com/in/esmasrico)
+📫 esteban.mrb@icloud.com · [LinkedIn](https://linkedin.com/in/esteban-marcial-rico-bravo)
